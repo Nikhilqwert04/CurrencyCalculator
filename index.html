@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currency Calculator</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body class="bg-slate-50 text-slate-900 font-sans antialiased">
+  <div class="min-h-screen flex items-center justify-center p-4">
+    <div class="bg-white p-8 rounded-2xl shadow-xl w-full max-w-md border border-slate-100">
+      <h1 class="text-3xl font-bold text-center text-indigo-600 mb-6">Currency Calculator</h1>
+      <p class="text-center text-slate-500 mb-8">Ready to convert!</p>
+
+      <div class="space-y-5">
+        <form>
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1.5">Amount</label>
+            <input type="number"
+              class=" amount w-full border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-shadow"
+              placeholder="0.00" />
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1.5">From</label>
+              <select
+                class="Selectfrom selectorto w-full border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-shadow bg-white">
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1.5">To</label>
+              <select
+                class=" Selectto w-full border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-shadow bg-white">
+              </select>
+            </div>
+          </div>
+
+          <input type="submit"
+            class="w-full bg-indigo-600 text-white font-semibold py-3.5 rounded-xl hover:bg-indigo-700 active:bg-indigo-800 transition-colors shadow-sm mt-4"/>
+        </form>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/srcipt.js"></script>
+</body>
+
+</html>
