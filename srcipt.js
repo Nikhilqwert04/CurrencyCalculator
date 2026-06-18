@@ -342,6 +342,8 @@ let countries = {
 	"zwl": "Zimbabwean Dollar"
 }
 
+console.log(Object.entries(countries));
+
 let Selectform = document.querySelectorAll(".Selectfrom");
 let Selectto = document.querySelectorAll(".Selectto");
 let optionfrom = document.querySelector(".Selectfrom");
